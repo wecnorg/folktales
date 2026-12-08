@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Sitemap: https://folktales.wecn.org/sitemap.xml
+Sitemap: https://folktales.wecn.org/sitemap-en.xml
